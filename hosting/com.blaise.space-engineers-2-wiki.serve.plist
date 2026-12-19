@@ -3,8 +3,9 @@
 <plist version="1.0"><dict>
 <key>Label</key><string>com.blaise.space-engineers-2-wiki.serve</string>
 <key>ProgramArguments</key><array>
-<string>/opt/homebrew/bin/python3</string><string>/Users/blaise/space-engineers-2-wiki/serve.py</string><string>8752</string><string>/Users/blaise/space-engineers-2-wiki/build/site</string>
+<string>/Users/blaise/space-engineers-2-wiki/packages/wiki-serve/target/release/wiki-serve</string><string>8752</string><string>/Users/blaise/space-engineers-2-wiki/build/site</string>
 </array>
+<key>WorkingDirectory</key><string>/Users/blaise/space-engineers-2-wiki</string>
 <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
 <key>StandardErrorPath</key><string>/Users/blaise/space-engineers-2-wiki/logs/serve.log</string>
 </dict></plist>
