@@ -1,8 +1,8 @@
 :root{
-/* Space Engineers 2. Variable contract: see base.css */
---bg:#14171c;--panel:#1c2128;--panel2:#242a33;--line:#353d49;--fg:#e6e9ee;--muted:#97a0ad;
---accent:#4fc3d9;--accent2:#f0a33c;--link:#7fd6e8;--good:#7ee07e;--bad:#ff6b6b;
---header-bg:#0f1216ee;--code-bg:#101317;--code-inline:#2a313b;--inset:#101317;--row-hover:#262c36;
---btn-bg:#16323a;--btn-hover:#1f4652;--btn-line:#3a8a9c;--on-bg:#1b3d47;--focus:#4fc3d9;--shadow:#000a}
+/* Space Engineers 2: the official site's charcoal, slate teal and signal orange (2.spaceengineersgame.com). Variable contract: see base.css */
+--bg:#161c21;--panel:#1a2228;--panel2:#252d34;--line:#3a4650;--fg:#eef1f3;--muted:#a3b3b8;
+--accent:#e08b0e;--accent2:#8fb3bb;--link:#f2a744;--good:#7ccf7a;--bad:#e5534b;
+--header-bg:#12171bee;--code-bg:#12171b;--code-inline:#2b343c;--inset:#12171b;--row-hover:#222a31;
+--btn-bg:#3a2a10;--btn-hover:#4e3815;--btn-line:#a8680c;--on-bg:#44300f;--focus:#e08b0e;--shadow:#000a}
 .welcome .soon{display:inline-block;margin:.2rem 0 1rem;padding:.2rem .7rem;border:1px solid var(--accent);border-radius:var(--r-pill);color:var(--accent)}
 .notfound{text-align:center}
