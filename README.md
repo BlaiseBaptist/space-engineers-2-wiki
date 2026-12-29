@@ -28,13 +28,13 @@ packages/wiki-serve/target/release/wiki-serve 8000   # serve build/site on http:
   non-loopback host or `--dev` adds the dev theme in `hosting/dev-theme.css`;
   `--prod` turns it off. The default port is in `hosting/serve.conf`.
 - Live site: <https://space-engineers-2.tail2b35ba.ts.net>. The wiki is its own userspace
-  Tailscale node (`hosting/com.blaise.tailscaled-space-engineers-2.plist`, state in
+  Tailscale node (`wiki-tailscaled@space-engineers-2.service` on war, from mindustry-wiki, state in
   `~/.local/state/ts-space-engineers-2`) whose Funnel points straight at the server on 8752
-  (`hosting/com.blaise.space-engineers-2-wiki.serve.plist`). Log the node in with
+  (`hosting/space-engineers-2-wiki.service`). Log the node in with
   `~/factorio-wiki/hosting/join-tailnet.sh space-engineers-2 8752`.
-- `hosting/com.blaise.space-engineers-2-wiki.build.plist` rebuilds the site nightly at 06:37.
+- `hosting/space-engineers-2-wiki-build.timer` rebuilds the site nightly at 06:37.
 - Deploy: `./deploy.sh` fast-forwards to `origin/main`, runs `build.sh`, installs or restarts
-  the `com.blaise.space-engineers-2-wiki.serve` launchd job and checks that it answers.
+  the `space-engineers-2-wiki.service` systemd user unit on war and checks that it answers.
 
 Space Engineers 2 is © Keen Software House; this site is not affiliated with them.
 
